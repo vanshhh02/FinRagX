@@ -1,6 +1,6 @@
 import json
 import os
-from datetime import datetime
+from datetime import datetime, timezone
 
 MANIFEST_PATH = "ingest_manifest.json"
 
@@ -35,7 +35,7 @@ class IngestManifest:
             "doc_id": doc_id,
             "hash": file_hash,
             "version": version,
-            "last_ingested": datetime.utcnow().isoformat()
+            "last_ingested": datetime.now(timezone.utc).isoformat()
         }
 
         self.save()

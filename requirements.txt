@@ -1,9 +1,34 @@
-fastapi
-uvicorn
-sentence-transformers
-faiss-cpu
-pdfplumber
-python-docx
-transformers
-spacy
-streamlit
+# FinRAGX Dependencies
+
+# --- API ---
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic-settings>=2.0.0
+sse-starlette>=1.6.0
+python-multipart>=0.0.6
+
+# --- LLM & Embeddings ---
+sentence-transformers>=2.2.0
+transformers>=4.35.0
+
+# --- Retrieval ---
+faiss-cpu>=1.7.4
+rank-bm25>=0.2.2
+
+# --- Document Processing ---
+pdfplumber>=0.10.0
+python-docx>=1.0.0
+spacy>=3.7.0
+
+# --- UI ---
+streamlit>=1.28.0
+
+# --- Utilities ---
+requests>=2.31.0
+
+# --- Dev / Test ---
+pytest>=7.4.0
+pytest-cov>=4.1.0
+anyio>=4.0.0
+ruff>=0.1.0
+httpx>=0.25.0
